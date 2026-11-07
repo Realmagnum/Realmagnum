@@ -33,6 +33,13 @@ Engineering and orchestrating software through agentic workflows. Exploring loca
 
 ---
 
+### [OpenCode](https://github.com/anomalyco/opencode) — The Open Source AI Coding Agent
+*Ecosystem: TypeScript, Solid.js, Desktop & Web UI*
+
+* **Line Comment Interaction & Modifier Safety ([PR #62070](https://github.com/anomalyco/opencode/pull/62070) · [Issue #61789](https://github.com/anomalyco/opencode/issues/61789) · [PR #61790](https://github.com/anomalyco/opencode/pull/61790)):** Identified and resolved a UI state bug where clicking the compact line-comment submit button unintentionally triggered direct prompt dispatch (`alternateSubmit`) due to stale modifier tracking. Proposed the event-driven modifier detection fix in [PR #61790](https://github.com/anomalyco/opencode/pull/61790), which was adopted and merged upstream by maintainers in [PR #62070](https://github.com/anomalyco/opencode/pull/62070).
+
+---
+
 ### [opencode-telegram-bot](https://github.com/grinev/opencode-telegram-bot) — Telegram Gateway for OpenCode
 *Ecosystem: Node.js, TypeScript, Telegram Bot API*
 
@@ -45,5 +52,5 @@ Engineering and orchestrating software through agentic workflows. Exploring loca
 
 * **AI & Local Inference:** llama.cpp, llama-swap, Ollama, vLLM, OpenAI-compatible APIs, Reasoning Models (DeepSeek R1, Qwen Thinking), context caching
 * **Systems, Networks & Infra:** Linux administration, Tailscale (routing, exit nodes, CGNAT), HTTP/SSE protocols, service automation
-* **Application Frameworks:** Node.js, Electron, TypeScript, Python, Swift / AppKit
+* **Application Frameworks:** Node.js, Electron, TypeScript, Solid.js, Python, Swift / AppKit
 * **Methodology:** Agentic software engineering, automated code review, and prompt orchestration
