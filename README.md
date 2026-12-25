@@ -6,6 +6,7 @@ Systems, networking, and Linux engineer working on applied AI — local LLM infe
 
 ## Local LLM Inference
 
+- **[maya-inkling-mini (v1.1.85-dev.1)](https://github.com/Realmagnum/maya-inkling-mini/releases/tag/v1.1.85-dev.1)** — CUDA/C++ two-way VRAM handoff in `maya-ik2` on a 16 GB GPU: dynamically unloads the speculative drafter to pinned host RAM to grow KV cache to 225K tokens, shrinks and transactionally restores it for short sessions, verified with fault-injection rollback tests.
 - **[benchmark-models](https://github.com/Realmagnum/benchmark-models)** — Local LLM test bench on RTX 4060 Ti 16 GB + 64 GB DDR5 (`llama.cpp` / `llama-swap`): KV-cache quantization, tiered VRAM/RAM offloading, MTP/n-gram speculative decoding, and retrieval checks up to 250K+ tokens.
 - **[orbitlm-16gb](https://github.com/Realmagnum/orbitlm-16gb)** — Benchmarks and self-quantized GGUF builds (`Q8_0`, `Q4_K_M`) for looped-depth `OrbitLM-1.8B-Thinking` on 16 GB VRAM: vLLM FP8 vs. `llama.cpp`, 44K context via Q4 KV + YaRN, MATH-500 token economics.
 - **[local-llm-speedup-docs](https://github.com/Realmagnum/local-llm-speedup-docs)** — Technical talk, slides, and runnable demos on local inference speedup methods (May–Dec 2026).
@@ -33,4 +34,4 @@ Systems, networking, and Linux engineer working on applied AI — local LLM infe
 
 - **AI & Inference:** `llama.cpp`, `llama-swap`, `vLLM`, `Ollama`, GGUF / KV-cache quantization, MTP/n-gram speculative decoding, MCP, Hermes Agent, OpenCode, `GigaAM` / `Whisper`
 - **Systems & Infra:** Linux, networking (Oxidized), Tailscale, self-hosted services, security hardening, VoIP
-- **Languages:** Python, TypeScript / JavaScript, Shell / PowerShell, plus project work in Swift and Rust
+- **Languages:** Python, TypeScript / JavaScript, Shell / PowerShell, plus project work in CUDA/C++, Swift, and Rust
